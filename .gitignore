@@ -1,0 +1,8 @@
+.venv/
+.venv310-rulefit/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/
+models/huggingface/
+datasets/
